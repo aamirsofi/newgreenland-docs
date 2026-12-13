@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Educian — New Greenland Documentation</title>
+  <meta name="description" content="Read-only documentation for the Educian New Greenland application.">
+  <style>
+    :root {
+      color-scheme: light;
+      --primary: #1769aa;
+      --primary-dark: #0b2e4f;
+      --background: #f5f7fa;
+      --surface: #ffffff;
+      --border: #d7dee7;
+      --muted: #52606d;
+      --success: #2f6b2f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: #1f2933;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      padding: 3rem 1.25rem;
+    }
+    header > div, main {
+      width: min(1100px, calc(100% - 2.5rem));
+      margin-inline: auto;
+    }
+    h1, h2, h3 { line-height: 1.25; }
+    h1 { margin: 0 0 .5rem; font-size: clamp(2rem, 5vw, 3.25rem); }
+    h2 { margin-top: 2.25rem; }
+    a { color: #075b9b; }
+    header a { color: #fff; }
+    .subtitle { max-width: 760px; font-size: 1.1rem; opacity: .92; }
+    .badge {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: .35rem .75rem;
+      border: 1px solid rgba(255,255,255,.55);
+      border-radius: 999px;
+      background: rgba(255,255,255,.12);
+      font-size: .9rem;
+    }
+    main { padding: 2rem 0 4rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      box-shadow: 0 3px 14px rgba(31, 41, 51, .06);
+    }
+    .card h3 { margin-top: 0; }
+    .card a {
+      display: inline-block;
+      margin-top: .75rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .card a:hover { text-decoration: underline; }
+    .notice {
+      border-left: 5px solid var(--success);
+      background: #edf8ed;
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    th, td {
+      padding: .75rem;
+      border: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #eaf1f7; }
+    .diagram {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Educian — New Greenland Documentation</h1>
+      <p class="subtitle">
+        Management overview and module documentation for the New Greenland Public School Educian application.
+      </p>
+      <span class="badge">Production review · Read-only · Draft</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="notice">
+      <strong>Production safety:</strong>
+      The documentation was prepared through read-only review. No production record was created,
+      modified, approved, rejected, deleted, or submitted.
+    </section>
+
+    <h2>Document Control</h2>
+    <table>
+      <tbody>
+        <tr><th>Institution</th><td>NEW GREENLAND PUBLIC SCHOOL</td></tr>
+        <tr><th>Role reviewed</th><td>ADMIN</td></tr>
+        <tr><th>Academic session</th><td>2026-2027</td></tr>
+        <tr><th>Review date</th><td>13 December 2026</td></tr>
+        <tr><th>Document status</th><td>Draft</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Application Navigation</h2>
+    <div class="diagram">
+      <pre class="mermaid">
+flowchart LR
+    A[Application URL] --> B[GSF Authentication]
+    B -->|Successful sign-in| C[School Operations Dashboard]
+    C --> D[Primary Navigation]
+    D --> E[Dashboard]
+    D --> F[Approvals]
+    D --> G[Attendance]
+    D --> H[Reports]
+    D --> I[Modules]
+    I --> J[Core Academic & Admin]
+    I --> K[Operations & Campus]
+    I --> L[Learning & Communication]
+    I --> M[Analytics & Settings]
+      </pre>
+    </div>
+
+    <h2>Documentation Modules</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Dashboard</h3>
+        <p>Authenticated entry point, operational metrics, approvals, attendance, fee links, and navigation.</p>
+        <a href="https://github.com/aamirsofi/educian-newgreenland-docs/blob/main/modules/dashboard.md">Open Dashboard documentation</a>
+      </article>
+      <article class="card">
+        <h3>Employees</h3>
+        <p>Employee directory, visible controls, profile flow, related modules, and change-impact analysis.</p>
+        <a href="https://github.com/aamirsofi/educian-newgreenland-docs/blob/main/modules/employees.md">Open Employees documentation</a>
+      </article>
+      <article class="card">
+        <h3>Approvals</h3>
+        <p>Purpose, request categories, workflow, decision controls, and approval/rejection impact.</p>
+        <a href="https://github.com/aamirsofi/educian-newgreenland-docs/blob/main/modules/approvals.md">Open Approvals documentation</a>
+      </article>
+      <article class="card">
+        <h3>Main README</h3>
+        <p>Management overview, module status, scope, limitations, and review and approval table.</p>
+        <a href="https://github.com/aamirsofi/educian-newgreenland-docs/blob/main/README.md">Open main documentation</a>
+      </article>
+    </div>
+
+    <h2>Module Review Status</h2>
+    <table>
+      <thead>
+        <tr><th>Module</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Dashboard</td><td>Reviewed</td></tr>
+        <tr><td>Employees</td><td>Entry-point review completed</td></tr>
+        <tr><td>Approvals</td><td>Entry-point and selected subpage review completed</td></tr>
+        <tr><td>Other modules</td><td>Pending detailed review</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Known Limitations</h2>
+    <ul>
+      <li>Detailed module workflows require one-by-one review.</li>
+      <li>Role-based permission differences require additional test accounts.</li>
+      <li>Approval, creation, edit, deletion, and submission actions require authorized testing.</li>
+      <li>Report filters and generated output require targeted review.</li>
+      <li>Exact downstream effects were not executed in the production environment.</li>
+    </ul>
+  </main>
+
+  <footer>
+    Educian — New Greenland Application Documentation · Public GitHub Pages site
+  </footer>
+
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+    mermaid.initialize({ startOnLoad: true, theme: "neutral" });
+  </script>
+</body>
+</html>
